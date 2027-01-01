@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -47,17 +48,45 @@ export default function About() {
             <div className="space-y-6 text-left text-base leading-relaxed text-white/80 sm:text-lg">
               <p>
                 Hi! I&apos;m{" "}
-                <strong className="text-white">Einon Cris O. Alcantara</strong>, a
-                Computer Science graduate from Cavite State University – Cavite
-                City Campus and a <strong className="text-white">Full-Stack Web Developer</strong> focused on building modern, scalable, and user-centered web applications using <strong className="text-white">React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL,</strong> and <strong className="text-white">MySQL</strong>.
+                <strong className="text-white">
+                  Einon Cris O. Alcantara
+                </strong>
+                , a Computer Science graduate from Cavite State University –
+                Cavite City Campus with a strong interest in full stack development. 
+                I enjoy building practical, user-centered
+                applications, developing responsive interfaces, and creating
+                reliable backend solutions.
               </p>
 
               <p>
-                I&apos;ve gained hands-on experience through an internship, online community, bootcamp and personal projects , developing applications with <strong className="text-white">REST APIs, authentication and authorization, Role-Based Access Control (RBAC), database integration, analytics, file management,</strong> and <strong className="text-white">AI-powered features</strong>, including <strong className="text-white">File Tracker</strong>, <strong className="text-white">Waste Track</strong>, <strong className="text-white">SixOneCafe</strong>, and <strong className="text-white">MindFul</strong>.
+                I&apos;ve gained hands-on experience through internships,
+                online community contributions, bootcamp training, and
+                personal projects. Throughout these experiences, I&apos;ve
+                worked on developing web applications and implementing
+                features involving{" "}
+                <strong className="text-white">
+                  RESTful APIs, authentication and authorization, database
+                  integration, Role-Based Access Control (RBAC), analytics,
+                  file management, and AI-powered features.
+                </strong>
               </p>
 
               <p>
-                I enjoy solving real-world problems through code, designing reliable backend systems, and creating intuitive user experiences. I&apos;m currently seeking opportunities as a <strong className="text-white">Junior Full-Stack Developer</strong> or <strong className="text-white">Web Developer</strong>, where I can contribute to a collaborative engineering team while continuing to grow toward becoming a <strong className="text-white">Software Engineer</strong>.
+                I&apos;m open to entry-level opportunities across various{" "}
+                <strong className="text-white">
+                  Software Development roles
+                </strong>
+                , including{" "}
+                <strong className="text-white">Frontend Development</strong>,{" "}
+                <strong className="text-white">Backend Development</strong>,{" "}
+                <strong className="text-white">Full-Stack Development</strong>
+                , <strong className="text-white">API Integration</strong>,
+                and other related IT positions. I&apos;m eager to contribute
+                to a team, learn from experienced developers, and continuously
+                improve my technical skills. My long-term goal is to grow into
+                a well-rounded{" "}
+                <strong className="text-white">Software Engineer</strong>.
+                I&apos;m available to start as soon as possible.
               </p>
             </div>
           </div>

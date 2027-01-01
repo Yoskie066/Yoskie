@@ -24,7 +24,7 @@ const services = [
     icon: <Server className="w-6 h-6" />,
     title: "Backend Development",
     description:
-      "Developing server-side apps with Node.js, Express.js, PHP, Laravel, and Prisma ORM.",
+      "Developing server-side applications with Node.js, Express.js, Python, FastAPI, PHP, Laravel, and Prisma ORM.",
   },
   {
     icon: <LinkIcon className="w-6 h-6" />,
@@ -36,7 +36,7 @@ const services = [
     icon: <Cloud className="w-6 h-6" />,
     title: "Deployment & Hosting",
     description:
-      "Deploying web apps on Vercel and Render with Git and cloud databases.",
+      "Deploying and hosting web applications using Vercel, AWS, and Render, with Git and cloud databases.",
   },
   {
     icon: <Layout className="w-6 h-6" />,

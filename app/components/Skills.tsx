@@ -6,18 +6,28 @@ import {
   FaCss3Alt,
   FaJs,
   FaPhp,
+  FaPython,
+  FaJava,
   FaReact,
   FaNodeJs,
   FaGitAlt,
   FaLaravel,
+  FaAws,
+  FaGithub,
+  FaDocker,
+  FaShieldAlt,
+  FaGoogle,
+  FaServer,
 } from "react-icons/fa";
 
 import {
+  SiCplusplus,
   SiTypescript,
   SiTailwindcss,
   SiMui,
   SiNextdotjs,
   SiExpress,
+  SiFastapi,
   SiPrisma,
   SiMongodb,
   SiPostgresql,
@@ -26,7 +36,12 @@ import {
   SiRender,
   SiShadcnui,
   SiPostman,
+  SiXampp,
+  SiJsonwebtokens,
+  SiSqlalchemy,
 } from "react-icons/si";
+
+import { TbBrandCSharp } from "react-icons/tb";
 
 interface SkillItem {
   name: string;
@@ -41,47 +56,60 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Frontend Development",
+    title: "Programming Languages",
     skills: [
-      { name: "HTML", icon: FaHtml5, color: "#E34F26" },
-      { name: "CSS", icon: FaCss3Alt, color: "#1572B6" },
       { name: "JavaScript", icon: FaJs, color: "#F7DF1E" },
       { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+      { name: "Python", icon: FaPython, color: "#3776AB" },
+      { name: "PHP", icon: FaPhp, color: "#777BB4" },
+      { name: "Java", icon: FaJava, color: "#ED8B00" },
+      { name: "C++", icon: SiCplusplus, color: "#00599C" },
+      { name: "C#", icon: TbBrandCSharp, color: "#9B4F96" },
+    ],
+  },
+  {
+    title: "Front-End Technologies",
+    skills: [
+      { name: "HTML5", icon: FaHtml5, color: "#E34F26" },
+      { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
       { name: "React.js", icon: FaReact, color: "#61DAFB" },
       { name: "Next.js", icon: SiNextdotjs, color: "#FFFFFF" },
-    ],
-  },
-  {
-    title: "UI & Styling",
-    skills: [
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
       { name: "Material UI", icon: SiMui, color: "#007FFF" },
-      { name: "Shadcn UI", icon: SiShadcnui, color: "#FFFFFF" },
+      { name: "shadcn/ui", icon: SiShadcnui, color: "#FFFFFF" },
     ],
   },
   {
-    title: "Backend Development",
+    title: "Back-End Technologies",
     skills: [
       { name: "Node.js", icon: FaNodeJs, color: "#339933" },
       { name: "Express.js", icon: SiExpress, color: "#FFFFFF" },
-      { name: "PHP", icon: FaPhp, color: "#777BB4" },
+      { name: "FastAPI", icon: SiFastapi, color: "#009688" },
       { name: "Laravel", icon: FaLaravel, color: "#FF2D20" },
     ],
   },
   {
-    title: "Database & ORM",
+    title: "Databases & ORM",
     skills: [
-      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
+      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "MySQL", icon: SiMysql, color: "#4479A1" },
       { name: "Prisma", icon: SiPrisma, color: "#2D3748" },
+      { name: "SQLAlchemy", icon: SiSqlalchemy, color: "#D71F00" },
     ],
   },
   {
-    title: "Tools & Deployment",
+    title: "Authentication & Development Tools",
     skills: [
+      { name: "JWT", icon: SiJsonwebtokens, color: "#FB015B" },
+      { name: "OAuth", icon: FaShieldAlt, color: "#4285F4" },
+      { name: "Google Authentication", icon: FaGoogle, color: "#4285F4" },
       { name: "Git", icon: FaGitAlt, color: "#F05032" },
+      { name: "GitHub", icon: FaGithub, color: "#FFFFFF" },
       { name: "Postman", icon: SiPostman, color: "#FF6C37" },
+      { name: "XAMPP", icon: SiXampp, color: "#FB7A24" },
+      { name: "Docker", icon: FaDocker, color: "#2496ED" },
+      { name: "AWS", icon: FaAws, color: "#FF9900" },
       { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
       { name: "Render", icon: SiRender, color: "#FFFFFF" },
     ],

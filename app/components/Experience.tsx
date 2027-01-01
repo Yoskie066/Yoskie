@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -56,7 +57,17 @@ const experiences: ExperienceItem[] = [
       "Created multiple web apps with React, Node.js, Express.js, and MongoDB",
       "Applied Tailwind CSS for responsive and modern UI design",
     ],
-    techStack: ["React", "Tailwind CSS" , "Node.js", "Express.js", "MongoDB", "RestAPI" , "Gemini API", "Git"],
+    techStack: [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "RestAPI",
+      "JWT",
+      "Gemini API",
+      "Git",
+    ],
   },
   {
     year: "2025",
@@ -82,12 +93,37 @@ const experiences: ExperienceItem[] = [
       "TypeScript",
       "PostgreSQL",
       "RestAPI",
-      "Git"
+      "JWT",
+      "Git",
     ],
   },
   {
     year: "2026",
-    duration: "March 2026 – September 2026",
+    duration: "October – November 2026",
+    title: "Full Stack Developer Intern",
+    company: "Codomax Digital Solutions",
+    icon: Briefcase,
+    highlights: [
+      "Participated in a voluntary full-stack development internship",
+      "Gained practical experience in full-stack development through hands-on tasks and project work",
+      "Completed the internship and received a certificate of completion",
+    ],
+    techStack: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "RestAPI",
+      "JWT",
+      "Docker",
+      "Git",
+    ],
+  },
+  {
+    year: "2026",
+    duration: "March 2026 – Present",
     title: "Personal Projects",
     company: "Self-Employed",
     icon: Sparkles,
@@ -96,6 +132,7 @@ const experiences: ExperienceItem[] = [
       "Designed and deployed SixOneCafe (June–July 2026), a high-performance, mobile-responsive landing page for a local business in Cavite, featuring conversion-focused menu showcases and customer testimonials using Next.js and Tailwind CSS",
       "Developed MindFul (September 2026), an AI-driven mental wellness platform integrating Gemini API to generate context-aware guidance based on user dashboard analytics, daily mood, energy levels, and stress logs",
       "Engineered a centralized Admin Operations Hub and daily journaling system for MindFul using Prisma ORM, MySQL, Material UI, and Node.js to oversee user accounts, aggregate journal trends, and audit AI interaction logs",
+      "Currently developing INFOLENS, an AI-powered web application that extracts, searches, summarizes, and manages online articles using FastAPI, PostgreSQL, Tavily API, and Gemini API",
     ],
     techStack: [
       "React",
@@ -109,9 +146,14 @@ const experiences: ExperienceItem[] = [
       "Chart.js",
       "PostgreSQL",
       "MySQL",
-      "RestAPI",
+      "FastAPI",
+      "Python",
+      "SQLAlchemy",
+      "Tavily API",
       "Gemini API",
-      "Git"
+      "RestAPI",
+      "JWT",
+      "Git",
     ],
   },
 ];
